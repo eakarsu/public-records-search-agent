@@ -1,0 +1,30 @@
+{
+  "id": "public-records-search-agent",
+  "title": "Public Records Search Agent App",
+  "industry": "Legal, Compliance & Risk",
+  "industryId": "legal-compliance-risk",
+  "specialization": "Public Records Search Agent",
+  "sourcePlatformGroup": "legal-practice-platform",
+  "sources": [
+    "AIConsumerComplaintResolutionAgent",
+    "AIPublicRecordsSearchAgent",
+    "AITrademarkBrandProtectionMonitor",
+    "AIeDiscoverySystem"
+  ],
+  "featureCount": 241,
+  "candidateFeatureCount": 312,
+  "eliminatedSimilarFeatures": 71,
+  "evidenceCount": 527,
+  "aiPageCount": 0,
+  "sourceAIPageCount": 0,
+  "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
+  "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
+  "database": "database.sqlite",
+  "databaseSeed": {
+    "seededProjects": 2,
+    "seededTables": 34,
+    "seededRows": 517
+  },
+  "visibleFeatureCount": 58,
+  "featureVisibilityMode": "seeded-or-ai"
+}
