@@ -11,20 +11,20 @@
     "AITrademarkBrandProtectionMonitor",
     "AIeDiscoverySystem"
   ],
-  "featureCount": 241,
+  "featureCount": 238,
   "candidateFeatureCount": 312,
-  "eliminatedSimilarFeatures": 71,
-  "evidenceCount": 527,
-  "aiPageCount": 0,
-  "sourceAIPageCount": 0,
+  "eliminatedSimilarFeatures": 74,
+  "evidenceCount": 553,
+  "aiPageCount": 1,
+  "sourceAIPageCount": 1,
   "featureEvidencePolicy": "Existing source routes, pages, APIs, models, schemas, and navigation only",
   "optimizationPolicy": "Equivalent feature names are consolidated once per industry and assigned to one canonical app owner",
   "database": "database.sqlite",
   "databaseSeed": {
-    "seededProjects": 2,
-    "seededTables": 34,
-    "seededRows": 517
+    "seededProjects": 0,
+    "seededTables": 0,
+    "seededRows": 0
   },
-  "visibleFeatureCount": 58,
-  "featureVisibilityMode": "seeded-or-ai"
+  "visibleFeatureCount": 2,
+  "featureVisibilityMode": "seeded-or-ai-supplemented"
 }

@@ -1,5 +1,162 @@
 [
   {
+    "name": "Action",
+    "canonicalKey": "action",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/actions/:action"
+    ],
+    "sourceProjects": [
+      "AIeDiscoverySystem"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/public-records-search-agent"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIeDiscoverySystem",
+        "path": "backend/routes/enterpriseModules.js:617",
+        "route": "/:id/actions/:action",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      }
+    ]
+  },
+  {
+    "name": "Agent Chat",
+    "canonicalKey": "agent chat",
+    "aliases": [],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/AgentChat",
+      "/agent-chat",
+      "/tools/agent-chat"
+    ],
+    "sourceProjects": [
+      "AIConsumerComplaintResolutionAgent"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/public-records-search-agent"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIConsumerComplaintResolutionAgent",
+        "path": "backend/routes/ai.js:245",
+        "route": "/agent-chat",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIConsumerComplaintResolutionAgent",
+        "path": "frontend/src/App.jsx:104",
+        "route": "/tools/agent-chat",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIConsumerComplaintResolutionAgent",
+        "path": "frontend/src/pages/AgentChat.jsx",
+        "route": "/AgentChat",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIConsumerComplaintResolutionAgent",
+        "path": "frontend/src/tools.js:10",
+        "route": "/tools/agent-chat",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      }
+    ]
+  },
+  {
+    "name": "Agent Search",
+    "canonicalKey": "agent search",
+    "aliases": [
+      "Agent Search Page"
+    ],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/AgentSearchPage",
+      "/agent-search"
+    ],
+    "sourceProjects": [
+      "AIPublicRecordsSearchAgent"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/public-records-search-agent"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIPublicRecordsSearchAgent",
+        "path": "backend/routes/ai.js:262",
+        "route": "/agent-search",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPublicRecordsSearchAgent",
+        "path": "frontend/src/App.js:88",
+        "route": "/agent-search",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPublicRecordsSearchAgent",
+        "path": "frontend/src/pages/AgentSearchPage.js",
+        "route": "/AgentSearchPage",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      }
+    ]
+  },
+  {
+    "name": "Agentic Search Chain Page",
+    "canonicalKey": "agentic chain search",
+    "aliases": [
+      "Agentic Search Chain"
+    ],
+    "kinds": [
+      "api",
+      "page"
+    ],
+    "routes": [
+      "/AgenticSearchChainPage",
+      "/agentic-search-chain"
+    ],
+    "sourceProjects": [
+      "AIeDiscoverySystem"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/public-records-search-agent"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIeDiscoverySystem",
+        "path": "backend/routes/ai.js:911",
+        "route": "/agentic-search-chain",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIeDiscoverySystem",
+        "path": "frontend/src/pages/AgenticSearchChainPage.jsx",
+        "route": "/AgenticSearchChainPage",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      }
+    ]
+  },
+  {
     "name": "AI Agentic Search Chain",
     "canonicalKey": "agentic ai chain search",
     "aliases": [],
@@ -355,7 +512,7 @@
       {
         "kind": "api",
         "sourceProject": "AIProposalSOWGenerator",
-        "path": "backend/server.js:1746",
+        "path": "backend/server.js:1749",
         "route": "/api/ai-results",
         "originApp": "legal-compliance-risk/due-diligence-assistant"
       }
@@ -390,163 +547,6 @@
         "sourceProject": "AIeDiscoverySystem",
         "path": "frontend/src/components/Layout.jsx:131",
         "route": "/ai-witness-profile",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      }
-    ]
-  },
-  {
-    "name": "Action",
-    "canonicalKey": "action",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/:id/actions/:action"
-    ],
-    "sourceProjects": [
-      "AIeDiscoverySystem"
-    ],
-    "consolidatedFromApps": [
-      "legal-compliance-risk/public-records-search-agent"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/enterpriseModules.js:617",
-        "route": "/:id/actions/:action",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      }
-    ]
-  },
-  {
-    "name": "Agent Chat",
-    "canonicalKey": "agent chat",
-    "aliases": [],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/AgentChat",
-      "/agent-chat",
-      "/tools/agent-chat"
-    ],
-    "sourceProjects": [
-      "AIConsumerComplaintResolutionAgent"
-    ],
-    "consolidatedFromApps": [
-      "legal-compliance-risk/public-records-search-agent"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "backend/routes/ai.js:261",
-        "route": "/agent-chat",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:124",
-        "route": "/tools/agent-chat",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/pages/AgentChat.jsx",
-        "route": "/AgentChat",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/tools.js:10",
-        "route": "/tools/agent-chat",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      }
-    ]
-  },
-  {
-    "name": "Agent Search",
-    "canonicalKey": "agent search",
-    "aliases": [
-      "Agent Search Page"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/AgentSearchPage",
-      "/agent-search"
-    ],
-    "sourceProjects": [
-      "AIPublicRecordsSearchAgent"
-    ],
-    "consolidatedFromApps": [
-      "legal-compliance-risk/public-records-search-agent"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "backend/routes/ai.js:265",
-        "route": "/agent-search",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "frontend/src/App.js:88",
-        "route": "/agent-search",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "frontend/src/pages/AgentSearchPage.js",
-        "route": "/AgentSearchPage",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      }
-    ]
-  },
-  {
-    "name": "Agentic Search Chain Page",
-    "canonicalKey": "agentic chain search",
-    "aliases": [
-      "Agentic Search Chain"
-    ],
-    "kinds": [
-      "api",
-      "page"
-    ],
-    "routes": [
-      "/AgenticSearchChainPage",
-      "/agentic-search-chain"
-    ],
-    "sourceProjects": [
-      "AIeDiscoverySystem"
-    ],
-    "consolidatedFromApps": [
-      "legal-compliance-risk/public-records-search-agent"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/ai.js:907",
-        "route": "/agentic-search-chain",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIeDiscoverySystem",
-        "path": "frontend/src/pages/AgenticSearchChainPage.jsx",
-        "route": "/AgenticSearchChainPage",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
     ]
@@ -932,6 +932,20 @@
       },
       {
         "kind": "api",
+        "sourceProject": "AIColdChainMonitoringCompliance",
+        "path": "backend/routes/incidents.js:101",
+        "route": "/:id/analyze",
+        "originApp": "legal-compliance-risk/gdpr-data-mapping-privacy-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIColdChainMonitoringCompliance",
+        "path": "backend/routes/temperature.js:302",
+        "route": "/:id/analyze",
+        "originApp": "legal-compliance-risk/gdpr-data-mapping-privacy-manager"
+      },
+      {
+        "kind": "api",
         "sourceProject": "AIPermitZoningCompliance",
         "path": "backend/routes/adaCompliance.js:72",
         "route": "/:id/analyze",
@@ -1038,177 +1052,9 @@
       {
         "kind": "page",
         "sourceProject": "ai_regulatory_compliance",
-        "path": "frontend/src/App.tsx:50",
+        "path": "frontend/src/App.tsx:55",
         "route": "/ai/analyze",
         "originApp": "legal-compliance-risk/regulatory-compliance"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIColdChainMonitoringCompliance",
-        "path": "backend/routes/incidents.js:101",
-        "route": "/:id/analyze",
-        "originApp": "legal-compliance-risk/gdpr-data-mapping-privacy-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIColdChainMonitoringCompliance",
-        "path": "backend/routes/temperature.js:302",
-        "route": "/:id/analyze",
-        "originApp": "legal-compliance-risk/gdpr-data-mapping-privacy-manager"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/routes/founderCallAnalysis.js:42",
-        "route": "/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/server.js:1121",
-        "route": "/api/competitors/:id/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/server.js:1249",
-        "route": "/api/legal/:id/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/server.js:1378",
-        "route": "/api/management/:id/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/server.js:1509",
-        "route": "/api/deals/:id/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/server.js:1639",
-        "route": "/api/risk-scores/:id/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/server.js:1806",
-        "route": "/api/synergies/:id/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/server.js:1983",
-        "route": "/api/valuations/:id/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/server.js:2168",
-        "route": "/api/red-flag-detections/:id/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/server.js:2351",
-        "route": "/api/integration-plans/:id/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/server.js:349",
-        "route": "/api/companies/:id/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/server.js:480",
-        "route": "/api/financials/:id/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/server.js:611",
-        "route": "/api/news/:id/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/server.js:736",
-        "route": "/api/risks/:id/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/server.js:865",
-        "route": "/api/redflags/:id/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "backend/server.js:992",
-        "route": "/api/market/:id/analyze",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVendorRiskPerformanceScorer",
-        "path": "backend/src/routes/esgControversyMonitor.js:46",
-        "route": "/analyze",
-        "originApp": "legal-compliance-risk/vendor-contract-risk-monitor"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVendorRiskPerformanceScorer",
-        "path": "backend/src/routes/financialDistress.js:46",
-        "route": "/analyze",
-        "originApp": "legal-compliance-risk/vendor-contract-risk-monitor"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVendorRiskPerformanceScorer",
-        "path": "backend/src/routes/nTierSupplyMapping.js:46",
-        "route": "/analyze",
-        "originApp": "legal-compliance-risk/vendor-contract-risk-monitor"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVendorRiskPerformanceScorer",
-        "path": "backend/src/routes/riskAdjustedPricing.js:46",
-        "route": "/analyze",
-        "originApp": "legal-compliance-risk/vendor-contract-risk-monitor"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVendorRiskPerformanceScorer",
-        "path": "backend/src/routes/supplierConsolidationEngine.js:46",
-        "route": "/analyze",
-        "originApp": "legal-compliance-risk/vendor-contract-risk-monitor"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIVendorRiskPerformanceScorer",
-        "path": "backend/src/routes/supplyChainNetworkRisk.js:46",
-        "route": "/analyze",
-        "originApp": "legal-compliance-risk/vendor-contract-risk-monitor"
       },
       {
         "kind": "api",
@@ -1307,6 +1153,160 @@
         "path": "backend/routes/supplyChainResilienceMapping.js:46",
         "route": "/analyze",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/routes/founderCallAnalysis.js:42",
+        "route": "/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/server.js:1106",
+        "route": "/api/competitors/:id/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/server.js:1234",
+        "route": "/api/legal/:id/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/server.js:1363",
+        "route": "/api/management/:id/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/server.js:1494",
+        "route": "/api/deals/:id/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/server.js:1624",
+        "route": "/api/risk-scores/:id/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/server.js:1791",
+        "route": "/api/synergies/:id/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/server.js:1968",
+        "route": "/api/valuations/:id/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/server.js:2153",
+        "route": "/api/red-flag-detections/:id/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/server.js:2336",
+        "route": "/api/integration-plans/:id/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/server.js:334",
+        "route": "/api/companies/:id/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/server.js:465",
+        "route": "/api/financials/:id/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/server.js:596",
+        "route": "/api/news/:id/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/server.js:721",
+        "route": "/api/risks/:id/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/server.js:850",
+        "route": "/api/redflags/:id/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "backend/server.js:977",
+        "route": "/api/market/:id/analyze",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVendorRiskPerformanceScorer",
+        "path": "backend/src/routes/esgControversyMonitor.js:46",
+        "route": "/analyze",
+        "originApp": "legal-compliance-risk/vendor-contract-risk-monitor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVendorRiskPerformanceScorer",
+        "path": "backend/src/routes/financialDistress.js:46",
+        "route": "/analyze",
+        "originApp": "legal-compliance-risk/vendor-contract-risk-monitor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVendorRiskPerformanceScorer",
+        "path": "backend/src/routes/nTierSupplyMapping.js:46",
+        "route": "/analyze",
+        "originApp": "legal-compliance-risk/vendor-contract-risk-monitor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVendorRiskPerformanceScorer",
+        "path": "backend/src/routes/riskAdjustedPricing.js:46",
+        "route": "/analyze",
+        "originApp": "legal-compliance-risk/vendor-contract-risk-monitor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVendorRiskPerformanceScorer",
+        "path": "backend/src/routes/supplierConsolidationEngine.js:46",
+        "route": "/analyze",
+        "originApp": "legal-compliance-risk/vendor-contract-risk-monitor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIVendorRiskPerformanceScorer",
+        "path": "backend/src/routes/supplyChainNetworkRisk.js:46",
+        "route": "/analyze",
+        "originApp": "legal-compliance-risk/vendor-contract-risk-monitor"
       }
     ]
   },
@@ -1337,6 +1337,143 @@
     ]
   },
   {
+    "name": "Appeals",
+    "canonicalKey": "appeal",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/complaints/:id/appeals"
+    ],
+    "sourceProjects": [
+      "AIConsumerComplaintResolutionAgent"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/public-records-search-agent"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIConsumerComplaintResolutionAgent",
+        "path": "backend/routes/complaintWorkflow.js:58",
+        "route": "/complaints/:id/appeals",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      }
+    ]
+  },
+  {
+    "name": "Assess",
+    "canonicalKey": "assess",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/:id/assess",
+      "/assess",
+      "/cases/:id/assess"
+    ],
+    "sourceProjects": [
+      "AIColdChainMonitoringCompliance",
+      "AIExportControlSanctionsScreener",
+      "AIMandADealRoom",
+      "AINotaryDocumentVerification",
+      "AIProposalSOWGenerator",
+      "AIPublicRecordsSearchAgent",
+      "AITenantRightsAdvisor",
+      "AITrademarkBrandProtectionMonitor",
+      "AIeDiscoverySystem"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/automatedatagovernance",
+      "legal-compliance-risk/due-diligence-assistant",
+      "legal-compliance-risk/firmflow-ai-merged",
+      "legal-compliance-risk/gdpr-data-mapping-privacy-manager",
+      "legal-compliance-risk/public-records-search-agent",
+      "legal-compliance-risk/tenant-rights-advisor"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AINotaryDocumentVerification",
+        "path": "backend/governance/routerFactory.js:190",
+        "route": "/cases/:id/assess",
+        "originApp": "legal-compliance-risk/firmflow-ai-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPublicRecordsSearchAgent",
+        "path": "backend/governance/routerFactory.js:190",
+        "route": "/cases/:id/assess",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITrademarkBrandProtectionMonitor",
+        "path": "backend/governance/routerFactory.js:213",
+        "route": "/cases/:id/assess",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITrademarkBrandProtectionMonitor",
+        "path": "backend/routes/trademarks.js:82",
+        "route": "/assess",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIeDiscoverySystem",
+        "path": "backend/governance/routerFactory.js:213",
+        "route": "/cases/:id/assess",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITenantRightsAdvisor",
+        "path": "backend/governance/routerFactory.js:213",
+        "route": "/cases/:id/assess",
+        "originApp": "legal-compliance-risk/tenant-rights-advisor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIExportControlSanctionsScreener",
+        "path": "server/governance/routerFactory.js:113",
+        "route": "/cases/:id/assess",
+        "originApp": "legal-compliance-risk/automatedatagovernance"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIColdChainMonitoringCompliance",
+        "path": "backend/routes/compliance.js:103",
+        "route": "/:id/assess",
+        "originApp": "legal-compliance-risk/gdpr-data-mapping-privacy-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIColdChainMonitoringCompliance",
+        "path": "backend/routes/regulatory.js:94",
+        "route": "/:id/assess",
+        "originApp": "legal-compliance-risk/gdpr-data-mapping-privacy-manager"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMandADealRoom",
+        "path": "backend/governance/routerFactory.js:190",
+        "route": "/cases/:id/assess",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIProposalSOWGenerator",
+        "path": "backend/governance/routerFactory.js:190",
+        "route": "/cases/:id/assess",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      }
+    ]
+  },
+  {
     "name": "At",
     "canonicalKey": "at",
     "aliases": [],
@@ -1359,6 +1496,49 @@
         "path": "backend/routes/depositionVideoSync.js:42",
         "route": "/:id/at",
         "originApp": "legal-compliance-risk/public-records-search-agent"
+      }
+    ]
+  },
+  {
+    "name": "Attempts",
+    "canonicalKey": "attempt",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/outbox/:id/attempts"
+    ],
+    "sourceProjects": [
+      "AITenantRightsAdvisor",
+      "AITrademarkBrandProtectionMonitor",
+      "AIeDiscoverySystem"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/public-records-search-agent",
+      "legal-compliance-risk/tenant-rights-advisor"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITrademarkBrandProtectionMonitor",
+        "path": "backend/governance/routerFactory.js:392",
+        "route": "/outbox/:id/attempts",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIeDiscoverySystem",
+        "path": "backend/governance/routerFactory.js:392",
+        "route": "/outbox/:id/attempts",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITenantRightsAdvisor",
+        "path": "backend/governance/routerFactory.js:392",
+        "route": "/outbox/:id/attempts",
+        "originApp": "legal-compliance-risk/tenant-rights-advisor"
       }
     ]
   },
@@ -1451,7 +1631,7 @@
       {
         "kind": "api",
         "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/ai.js:929",
+        "path": "backend/routes/ai.js:933",
         "route": "/batch-tag-suggest",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -1485,7 +1665,7 @@
       {
         "kind": "api",
         "sourceProject": "AITrademarkBrandProtectionMonitor",
-        "path": "backend/routes/ai.js:71",
+        "path": "backend/routes/ai.js:69",
         "route": "/brand-health",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -1544,7 +1724,7 @@
       {
         "kind": "api",
         "sourceProject": "AITrademarkBrandProtectionMonitor",
-        "path": "backend/routes/ai.js:209",
+        "path": "backend/routes/ai.js:207",
         "route": "/brand-sentiment-report",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -1594,7 +1774,7 @@
       {
         "kind": "api",
         "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/ai.js:85",
+        "path": "backend/routes/ai.js:89",
         "route": "/bulk-classify",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -1620,7 +1800,7 @@
       {
         "kind": "api",
         "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "backend/routes/ai.js:139",
+        "path": "backend/routes/ai.js:136",
         "route": "/analyze/business",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -1670,7 +1850,7 @@
       {
         "kind": "api",
         "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "backend/routes/ai.js:209",
+        "path": "backend/routes/ai.js:206",
         "route": "/analyze/campaign",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -1746,7 +1926,7 @@
       {
         "kind": "api",
         "sourceProject": "AITrademarkBrandProtectionMonitor",
-        "path": "backend/routes/ai.js:247",
+        "path": "backend/routes/ai.js:245",
         "route": "/cease-and-desist",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -2061,7 +2241,7 @@
   },
   {
     "name": "Cf Market Expansion Scouting Identifying Infringements In New",
-    "canonicalKey": "cf expansion identifying in infringements market scouting",
+    "canonicalKey": "cf expansion identifying in infringement market scouting",
     "aliases": [],
     "kinds": [
       "page"
@@ -2087,7 +2267,7 @@
   },
   {
     "name": "Cf Market Expansion Scouting Identifying Infringements In New Geographies",
-    "canonicalKey": "cf expansion geography identifying in infringements market scouting",
+    "canonicalKey": "cf expansion geography identifying in infringement market scouting",
     "aliases": [],
     "kinds": [
       "page"
@@ -2452,14 +2632,14 @@
       {
         "kind": "api",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "backend/routes/ai.js:217",
+        "path": "backend/routes/ai.js:201",
         "route": "/churn-risk",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
       {
         "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:122",
+        "path": "frontend/src/App.jsx:102",
         "route": "/tools/churn-risk",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -2603,7 +2783,7 @@
       {
         "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:95",
+        "path": "frontend/src/App.jsx:85",
         "route": "/cf/complaint-auto-routing-triage",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -2632,7 +2812,7 @@
       {
         "kind": "api",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "backend/routes/ai.js:80",
+        "path": "backend/routes/ai.js:64",
         "route": "/complaint-triage",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -2646,7 +2826,7 @@
       {
         "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:116",
+        "path": "frontend/src/App.jsx:96",
         "route": "/tools/complaint-triage",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -2662,6 +2842,32 @@
         "sourceProject": "AIConsumerComplaintResolutionAgent",
         "path": "frontend/src/tools.js:2",
         "route": "/tools/complaint-triage",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      }
+    ]
+  },
+  {
+    "name": "Complaints",
+    "canonicalKey": "complaint",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/organizations/:organizationId/complaints"
+    ],
+    "sourceProjects": [
+      "AIConsumerComplaintResolutionAgent"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/public-records-search-agent"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIConsumerComplaintResolutionAgent",
+        "path": "backend/routes/complaintWorkflow.js:14",
+        "route": "/organizations/:organizationId/complaints",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
     ]
@@ -2689,6 +2895,142 @@
         "path": "frontend/src/components/Layout.jsx:105",
         "route": "/compliance-rules",
         "originApp": "legal-compliance-risk/public-records-search-agent"
+      }
+    ]
+  },
+  {
+    "name": "Connector Failures",
+    "canonicalKey": "connector failure",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/cases/:id/connector-failures",
+      "/connector-failures"
+    ],
+    "sourceProjects": [
+      "AIExportControlSanctionsScreener",
+      "AIMandADealRoom",
+      "AINotaryDocumentVerification",
+      "AIProposalSOWGenerator",
+      "AIPublicRecordsSearchAgent",
+      "AITenantRightsAdvisor",
+      "AITrademarkBrandProtectionMonitor",
+      "AIeDiscoverySystem"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/automatedatagovernance",
+      "legal-compliance-risk/due-diligence-assistant",
+      "legal-compliance-risk/firmflow-ai-merged",
+      "legal-compliance-risk/public-records-search-agent",
+      "legal-compliance-risk/tenant-rights-advisor"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AINotaryDocumentVerification",
+        "path": "backend/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "legal-compliance-risk/firmflow-ai-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AINotaryDocumentVerification",
+        "path": "backend/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "legal-compliance-risk/firmflow-ai-merged"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPublicRecordsSearchAgent",
+        "path": "backend/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIPublicRecordsSearchAgent",
+        "path": "backend/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITrademarkBrandProtectionMonitor",
+        "path": "backend/governance/routerFactory.js:523",
+        "route": "/connector-failures",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITrademarkBrandProtectionMonitor",
+        "path": "backend/governance/routerFactory.js:542",
+        "route": "/cases/:id/connector-failures",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIeDiscoverySystem",
+        "path": "backend/governance/routerFactory.js:523",
+        "route": "/connector-failures",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIeDiscoverySystem",
+        "path": "backend/governance/routerFactory.js:542",
+        "route": "/cases/:id/connector-failures",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITenantRightsAdvisor",
+        "path": "backend/governance/routerFactory.js:523",
+        "route": "/connector-failures",
+        "originApp": "legal-compliance-risk/tenant-rights-advisor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITenantRightsAdvisor",
+        "path": "backend/governance/routerFactory.js:542",
+        "route": "/cases/:id/connector-failures",
+        "originApp": "legal-compliance-risk/tenant-rights-advisor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIExportControlSanctionsScreener",
+        "path": "server/governance/routerFactory.js:170",
+        "route": "/connector-failures",
+        "originApp": "legal-compliance-risk/automatedatagovernance"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMandADealRoom",
+        "path": "backend/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIMandADealRoom",
+        "path": "backend/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIProposalSOWGenerator",
+        "path": "backend/governance/routerFactory.js:304",
+        "route": "/connector-failures",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIProposalSOWGenerator",
+        "path": "backend/governance/routerFactory.js:321",
+        "route": "/connector-failures",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
       }
     ]
   },
@@ -2742,7 +3084,7 @@
       {
         "kind": "api",
         "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "backend/routes/ai.js:432",
+        "path": "backend/routes/ai.js:429",
         "route": "/contradiction-detection",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -2786,7 +3128,7 @@
       {
         "kind": "api",
         "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/ai.js:854",
+        "path": "backend/routes/ai.js:858",
         "route": "/cost-projection",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -2845,7 +3187,7 @@
       {
         "kind": "api",
         "sourceProject": "AITrademarkBrandProtectionMonitor",
-        "path": "backend/routes/ai.js:476",
+        "path": "backend/routes/ai.js:474",
         "route": "/counterfeit-image-cv",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -2969,7 +3311,7 @@
   },
   {
     "name": "Custom Views Page",
-    "canonicalKey": "custom views",
+    "canonicalKey": "custom view",
     "aliases": [],
     "kinds": [
       "page"
@@ -3024,6 +3366,27 @@
       },
       {
         "kind": "page",
+        "sourceProject": "AIDigitalcasemanager",
+        "path": "frontend/src/pages/CustomViewsPage.js",
+        "route": "/CustomViewsPage",
+        "originApp": "legal-compliance-risk/immigration-case-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIImmigrationCaseManager",
+        "path": "frontend/src/pages/CustomViewsPage.js",
+        "route": "/CustomViewsPage",
+        "originApp": "legal-compliance-risk/immigration-case-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIRefugeeAsylumCaseManager",
+        "path": "frontend/src/pages/CustomViewsPage.js",
+        "route": "/CustomViewsPage",
+        "originApp": "legal-compliance-risk/immigration-case-manager"
+      },
+      {
+        "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
         "path": "frontend/src/pages/CustomViewsPage.jsx",
         "route": "/CustomViewsPage",
@@ -3052,27 +3415,6 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AIDigitalcasemanager",
-        "path": "frontend/src/pages/CustomViewsPage.js",
-        "route": "/CustomViewsPage",
-        "originApp": "legal-compliance-risk/immigration-case-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIImmigrationCaseManager",
-        "path": "frontend/src/pages/CustomViewsPage.js",
-        "route": "/CustomViewsPage",
-        "originApp": "legal-compliance-risk/immigration-case-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIRefugeeAsylumCaseManager",
-        "path": "frontend/src/pages/CustomViewsPage.js",
-        "route": "/CustomViewsPage",
-        "originApp": "legal-compliance-risk/immigration-case-manager"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIEstatePlanningDigitalLegacy",
         "path": "frontend/src/pages/CustomViewsPage.js",
         "route": "/CustomViewsPage",
@@ -3087,24 +3429,10 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AICannabisCultivationCompliance",
-        "path": "frontend/src/pages/CustomViewsPage.jsx",
-        "route": "/CustomViewsPage",
-        "originApp": "legal-compliance-risk/regulatory-compliance"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPermitZoningCompliance",
+        "sourceProject": "AIGovernanceModelOps",
         "path": "frontend/src/pages/CustomViewsPage.js",
         "route": "/CustomViewsPage",
-        "originApp": "legal-compliance-risk/regulatory-compliance"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AiRegulatoryCompliance",
-        "path": "frontend/src/pages/CustomViewsPage.js",
-        "route": "/CustomViewsPage",
-        "originApp": "legal-compliance-risk/regulatory-compliance"
+        "originApp": "legal-compliance-risk/automatedatagovernance"
       },
       {
         "kind": "page",
@@ -3129,31 +3457,24 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AIGovernanceModelOps",
-        "path": "frontend/src/pages/CustomViewsPage.js",
-        "route": "/CustomViewsPage",
-        "originApp": "legal-compliance-risk/automatedatagovernance"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "frontend/src/pages/CustomViewsPage.js",
-        "route": "/CustomViewsPage",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIMandADealRoom",
-        "path": "frontend/src/pages/CustomViewsPage.js",
-        "route": "/CustomViewsPage",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIProposalSOWGenerator",
+        "sourceProject": "AICannabisCultivationCompliance",
         "path": "frontend/src/pages/CustomViewsPage.jsx",
         "route": "/CustomViewsPage",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
+        "originApp": "legal-compliance-risk/regulatory-compliance"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPermitZoningCompliance",
+        "path": "frontend/src/pages/CustomViewsPage.js",
+        "route": "/CustomViewsPage",
+        "originApp": "legal-compliance-risk/regulatory-compliance"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AiRegulatoryCompliance",
+        "path": "frontend/src/pages/CustomViewsPage.js",
+        "route": "/CustomViewsPage",
+        "originApp": "legal-compliance-risk/regulatory-compliance"
       },
       {
         "kind": "page",
@@ -3182,6 +3503,27 @@
         "path": "frontend/src/pages/CustomViewsPage.js",
         "route": "/CustomViewsPage",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "frontend/src/pages/CustomViewsPage.js",
+        "route": "/CustomViewsPage",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIMandADealRoom",
+        "path": "frontend/src/pages/CustomViewsPage.js",
+        "route": "/CustomViewsPage",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIProposalSOWGenerator",
+        "path": "frontend/src/pages/CustomViewsPage.jsx",
+        "route": "/CustomViewsPage",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
       }
     ]
   },
@@ -3231,7 +3573,7 @@
       {
         "kind": "api",
         "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/ai.js:370",
+        "path": "backend/routes/ai.js:374",
         "route": "/deposition-prep",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -3309,42 +3651,8 @@
       {
         "kind": "api",
         "sourceProject": "AITrademarkBrandProtectionMonitor",
-        "path": "backend/routes/ai.js:286",
+        "path": "backend/routes/ai.js:284",
         "route": "/dilution-score",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      }
-    ]
-  },
-  {
-    "name": "Document Id",
-    "canonicalKey": "document id",
-    "aliases": [],
-    "kinds": [
-      "api"
-    ],
-    "routes": [
-      "/:document_id",
-      "/document/:document_id"
-    ],
-    "sourceProjects": [
-      "AIeDiscoverySystem"
-    ],
-    "consolidatedFromApps": [
-      "legal-compliance-risk/public-records-search-agent"
-    ],
-    "evidence": [
-      {
-        "kind": "api",
-        "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/documentUpload.js:159",
-        "route": "/document/:document_id",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      },
-      {
-        "kind": "api",
-        "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/documentUpload.js:54",
-        "route": "/:document_id",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
     ]
@@ -3369,7 +3677,7 @@
       {
         "kind": "api",
         "sourceProject": "AITrademarkBrandProtectionMonitor",
-        "path": "backend/routes/ai.js:130",
+        "path": "backend/routes/ai.js:128",
         "route": "/domain-check",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -3499,7 +3807,7 @@
       {
         "kind": "api",
         "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/ai.js:683",
+        "path": "backend/routes/ai.js:687",
         "route": "/email-thread-cluster",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -3558,7 +3866,7 @@
       {
         "kind": "api",
         "sourceProject": "AITrademarkBrandProtectionMonitor",
-        "path": "backend/routes/ai.js:116",
+        "path": "backend/routes/ai.js:114",
         "route": "/enforcement",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -3588,7 +3896,7 @@
       {
         "kind": "api",
         "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "backend/routes/ai.js:329",
+        "path": "backend/routes/ai.js:326",
         "route": "/entity-link",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -3611,12 +3919,9 @@
   {
     "name": "Environmental",
     "canonicalKey": "environmental",
-    "aliases": [
-      "Environmental Record"
-    ],
+    "aliases": [],
     "kinds": [
-      "api",
-      "model"
+      "api"
     ],
     "routes": [
       "/analyze/environmental"
@@ -3631,10 +3936,27 @@
       {
         "kind": "api",
         "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "backend/routes/ai.js:195",
+        "path": "backend/routes/ai.js:192",
         "route": "/analyze/environmental",
         "originApp": "legal-compliance-risk/public-records-search-agent"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Environmental Record",
+    "canonicalKey": "environmental record",
+    "aliases": [],
+    "kinds": [
+      "model"
+    ],
+    "routes": [],
+    "sourceProjects": [
+      "AIPublicRecordsSearchAgent"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/public-records-search-agent"
+    ],
+    "evidence": [
       {
         "kind": "model",
         "sourceProject": "AIPublicRecordsSearchAgent",
@@ -3667,14 +3989,14 @@
       {
         "kind": "api",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "backend/routes/ai.js:194",
+        "path": "backend/routes/ai.js:178",
         "route": "/escalation-decision",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
       {
         "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:121",
+        "path": "frontend/src/App.jsx:101",
         "route": "/tools/escalation-decision",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -3818,7 +4140,7 @@
       {
         "kind": "api",
         "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "backend/routes/ai.js:69",
+        "path": "backend/routes/ai.js:66",
         "route": "/analyze/foia",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -3848,7 +4170,7 @@
       {
         "kind": "api",
         "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "backend/routes/ai.js:308",
+        "path": "backend/routes/ai.js:305",
         "route": "/foia-letter",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -3912,7 +4234,7 @@
       {
         "kind": "api",
         "sourceProject": "AITrademarkBrandProtectionMonitor",
-        "path": "backend/routes/ai.js:331",
+        "path": "backend/routes/ai.js:329",
         "route": "/franchise-compliance",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -4050,7 +4372,7 @@
   },
   {
     "name": "Gap No Analytics Or Reporting",
-    "canonicalKey": "analytics gap no or reporting",
+    "canonicalKey": "analytic gap no or reporting",
     "aliases": [],
     "kinds": [
       "page"
@@ -4386,7 +4708,7 @@
   },
   {
     "name": "Gap No Direct Integration With Uspto Wipo Databases Only",
-    "canonicalKey": "databases direct gap integration no only uspto wipo with",
+    "canonicalKey": "database direct gap integration no only uspto wipo with",
     "aliases": [],
     "kinds": [
       "page"
@@ -4446,7 +4768,7 @@
   },
   {
     "name": "Gap No External Datasource Integrations Court Do",
-    "canonicalKey": "court datasource do external gap integrations no",
+    "canonicalKey": "court datasource do external gap integration no",
     "aliases": [],
     "kinds": [
       "page"
@@ -4616,7 +4938,7 @@
   },
   {
     "name": "Gap No Integration With Law Firms For Enforcement",
-    "canonicalKey": "enforcement firms for gap integration law no with",
+    "canonicalKey": "enforcement firm for gap integration law no with",
     "aliases": [],
     "kinds": [
       "page"
@@ -4642,7 +4964,7 @@
   },
   {
     "name": "Gap No Integration With Law Firms For Enforcement Workflow",
-    "canonicalKey": "enforcement firms for gap integration law no with workflow",
+    "canonicalKey": "enforcement firm for gap integration law no with workflow",
     "aliases": [],
     "kinds": [
       "page"
@@ -4702,7 +5024,7 @@
   },
   {
     "name": "Gap No Notifications Routing Beyond Alerts Js",
-    "canonicalKey": "alerts beyond gap js no notifications routing",
+    "canonicalKey": "alert beyond gap js no notification routing",
     "aliases": [],
     "kinds": [
       "page"
@@ -4736,7 +5058,7 @@
   },
   {
     "name": "Gap No Notifications Webhooks Integrations",
-    "canonicalKey": "gap integration no notifications webhooks",
+    "canonicalKey": "gap integration no notification webhook",
     "aliases": [],
     "kinds": [
       "page"
@@ -5114,7 +5436,7 @@
   },
   {
     "name": "Gap No Webhooks For Real Time Alert Delivery",
-    "canonicalKey": "alert delivery for gap no real time webhooks",
+    "canonicalKey": "alert delivery for gap no real time webhook",
     "aliases": [],
     "kinds": [
       "page"
@@ -5148,7 +5470,7 @@
   },
   {
     "name": "Gap No Webhooks No External Data Source Push",
-    "canonicalKey": "data external gap no push source webhooks",
+    "canonicalKey": "data external gap no push source webhook",
     "aliases": [],
     "kinds": [
       "api"
@@ -5360,7 +5682,7 @@
       {
         "kind": "api",
         "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/ai.js:307",
+        "path": "backend/routes/ai.js:311",
         "route": "/key-document-summary",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -5421,20 +5743,32 @@
   {
     "name": "Legal Holds",
     "canonicalKey": "hold legal",
-    "aliases": [],
+    "aliases": [
+      "Legal Hold"
+    ],
     "kinds": [
       "page"
     ],
     "routes": [
+      "/documents/:documentId/legal-hold",
       "/legal-holds"
     ],
     "sourceProjects": [
-      "AIeDiscoverySystem"
+      "AIeDiscoverySystem",
+      "legalForms"
     ],
     "consolidatedFromApps": [
+      "legal-compliance-risk/firmflow-ai-merged",
       "legal-compliance-risk/public-records-search-agent"
     ],
     "evidence": [
+      {
+        "kind": "page",
+        "sourceProject": "legalForms",
+        "path": "routes/governed-documents.js:86",
+        "route": "/documents/:documentId/legal-hold",
+        "originApp": "legal-compliance-risk/firmflow-ai-merged"
+      },
       {
         "kind": "page",
         "sourceProject": "AIeDiscoverySystem",
@@ -5464,7 +5798,7 @@
       {
         "kind": "api",
         "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "backend/routes/ai.js:223",
+        "path": "backend/routes/ai.js:220",
         "route": "/analyze/license",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -5490,7 +5824,7 @@
       {
         "kind": "api",
         "sourceProject": "AITrademarkBrandProtectionMonitor",
-        "path": "backend/routes/ai.js:158",
+        "path": "backend/routes/ai.js:156",
         "route": "/logo-analyze",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -5609,7 +5943,7 @@
       {
         "kind": "api",
         "sourceProject": "AITrademarkBrandProtectionMonitor",
-        "path": "backend/routes/ai.js:370",
+        "path": "backend/routes/ai.js:368",
         "route": "/market-expansion",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -5701,266 +6035,6 @@
     ]
   },
   {
-    "name": "No Analytics Or Reporting",
-    "canonicalKey": "analytics no or reporting",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/no-analytics-or-reporting"
-    ],
-    "sourceProjects": [
-      "AIConsumerComplaintResolutionAgent"
-    ],
-    "consolidatedFromApps": [
-      "legal-compliance-risk/public-records-search-agent"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:108",
-        "route": "/gap/no-analytics-or-reporting",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      }
-    ]
-  },
-  {
-    "name": "No Categorization Or Assignment Workflow",
-    "canonicalKey": "assignment categorization no or workflow",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/no-categorization-or-assignment-workflow"
-    ],
-    "sourceProjects": [
-      "AIConsumerComplaintResolutionAgent"
-    ],
-    "consolidatedFromApps": [
-      "legal-compliance-risk/public-records-search-agent"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:105",
-        "route": "/gap/no-categorization-or-assignment-workflow",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      }
-    ]
-  },
-  {
-    "name": "No Complaint Auto Routing Triage AI",
-    "canonicalKey": "ai auto complaint no routing triage",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/no-complaint-auto-routing-triage-ai"
-    ],
-    "sourceProjects": [
-      "AIConsumerComplaintResolutionAgent"
-    ],
-    "consolidatedFromApps": [
-      "legal-compliance-risk/public-records-search-agent"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:100",
-        "route": "/gap/no-complaint-auto-routing-triage-ai",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      }
-    ]
-  },
-  {
-    "name": "No Complaint Intake Form Or API",
-    "canonicalKey": "api complaint form intake no or",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/no-complaint-intake-form-or-api"
-    ],
-    "sourceProjects": [
-      "AIConsumerComplaintResolutionAgent"
-    ],
-    "consolidatedFromApps": [
-      "legal-compliance-risk/public-records-search-agent"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:104",
-        "route": "/gap/no-complaint-intake-form-or-api",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      }
-    ]
-  },
-  {
-    "name": "No Customer Communication Channel",
-    "canonicalKey": "channel communication customer no",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/no-customer-communication-channel"
-    ],
-    "sourceProjects": [
-      "AIConsumerComplaintResolutionAgent"
-    ],
-    "consolidatedFromApps": [
-      "legal-compliance-risk/public-records-search-agent"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:107",
-        "route": "/gap/no-customer-communication-channel",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      }
-    ]
-  },
-  {
-    "name": "No Notifications Webhooks Integrations",
-    "canonicalKey": "integration no notifications webhooks",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/no-notifications-webhooks-integrations"
-    ],
-    "sourceProjects": [
-      "AIConsumerComplaintResolutionAgent"
-    ],
-    "consolidatedFromApps": [
-      "legal-compliance-risk/public-records-search-agent"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:109",
-        "route": "/gap/no-notifications-webhooks-integrations",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      }
-    ]
-  },
-  {
-    "name": "No Resolution Prediction Or Churn Risk Scoring",
-    "canonicalKey": "churn no or prediction resolution risk scoring",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/no-resolution-prediction-or-churn-risk-scoring"
-    ],
-    "sourceProjects": [
-      "AIConsumerComplaintResolutionAgent"
-    ],
-    "consolidatedFromApps": [
-      "legal-compliance-risk/public-records-search-agent"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:102",
-        "route": "/gap/no-resolution-prediction-or-churn-risk-scoring",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      }
-    ]
-  },
-  {
-    "name": "No Resolution Tracking Or Escalation Chain",
-    "canonicalKey": "chain escalation no or resolution tracking",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/no-resolution-tracking-or-escalation-chain"
-    ],
-    "sourceProjects": [
-      "AIConsumerComplaintResolutionAgent"
-    ],
-    "consolidatedFromApps": [
-      "legal-compliance-risk/public-records-search-agent"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:106",
-        "route": "/gap/no-resolution-tracking-or-escalation-chain",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      }
-    ]
-  },
-  {
-    "name": "No Root Cause Clustering AI",
-    "canonicalKey": "ai cause clustering no root",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/no-root-cause-clustering-ai"
-    ],
-    "sourceProjects": [
-      "AIConsumerComplaintResolutionAgent"
-    ],
-    "consolidatedFromApps": [
-      "legal-compliance-risk/public-records-search-agent"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:103",
-        "route": "/gap/no-root-cause-clustering-ai",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      }
-    ]
-  },
-  {
-    "name": "No Sentiment Driven Escalation",
-    "canonicalKey": "driven escalation no sentiment",
-    "aliases": [],
-    "kinds": [
-      "page"
-    ],
-    "routes": [
-      "/gap/no-sentiment-driven-escalation"
-    ],
-    "sourceProjects": [
-      "AIConsumerComplaintResolutionAgent"
-    ],
-    "consolidatedFromApps": [
-      "legal-compliance-risk/public-records-search-agent"
-    ],
-    "evidence": [
-      {
-        "kind": "page",
-        "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:101",
-        "route": "/gap/no-sentiment-driven-escalation",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      }
-    ]
-  },
-  {
     "name": "Notification Delivery",
     "canonicalKey": "delivery notification",
     "aliases": [],
@@ -5987,6 +6061,71 @@
     ]
   },
   {
+    "name": "Outbox",
+    "canonicalKey": "outbox",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/cases/:id/outbox",
+      "/outbox"
+    ],
+    "sourceProjects": [
+      "AITenantRightsAdvisor",
+      "AITrademarkBrandProtectionMonitor",
+      "AIeDiscoverySystem"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/public-records-search-agent",
+      "legal-compliance-risk/tenant-rights-advisor"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AITrademarkBrandProtectionMonitor",
+        "path": "backend/governance/routerFactory.js:332",
+        "route": "/outbox",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITrademarkBrandProtectionMonitor",
+        "path": "backend/governance/routerFactory.js:352",
+        "route": "/cases/:id/outbox",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIeDiscoverySystem",
+        "path": "backend/governance/routerFactory.js:332",
+        "route": "/outbox",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AIeDiscoverySystem",
+        "path": "backend/governance/routerFactory.js:352",
+        "route": "/cases/:id/outbox",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITenantRightsAdvisor",
+        "path": "backend/governance/routerFactory.js:332",
+        "route": "/outbox",
+        "originApp": "legal-compliance-risk/tenant-rights-advisor"
+      },
+      {
+        "kind": "api",
+        "sourceProject": "AITenantRightsAdvisor",
+        "path": "backend/governance/routerFactory.js:352",
+        "route": "/cases/:id/outbox",
+        "originApp": "legal-compliance-risk/tenant-rights-advisor"
+      }
+    ]
+  },
+  {
     "name": "Post Resolution Summary",
     "canonicalKey": "post resolution summary",
     "aliases": [],
@@ -6009,14 +6148,14 @@
       {
         "kind": "api",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "backend/routes/ai.js:295",
+        "path": "backend/routes/ai.js:279",
         "route": "/post-resolution-summary",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
       {
         "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:125",
+        "path": "frontend/src/App.jsx:105",
         "route": "/tools/post-resolution-summary",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -6086,7 +6225,7 @@
       {
         "kind": "api",
         "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/ai.js:881",
+        "path": "backend/routes/ai.js:885",
         "route": "/predictive-coding-feedback",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -6119,7 +6258,7 @@
       {
         "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:99",
+        "path": "frontend/src/App.jsx:89",
         "route": "/cf/predictive-refund-scoring",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -6209,7 +6348,7 @@
       {
         "kind": "api",
         "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/ai.js:962",
+        "path": "backend/routes/ai.js:966",
         "route": "/privilege-rate-report",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -6242,7 +6381,7 @@
       {
         "kind": "api",
         "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/ai.js:166",
+        "path": "backend/routes/ai.js:170",
         "route": "/privilege-review",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -6528,7 +6667,7 @@
       {
         "kind": "api",
         "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/ai.js:616",
+        "path": "backend/routes/ai.js:620",
         "route": "/redaction-suggest",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -6564,14 +6703,14 @@
       {
         "kind": "api",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "backend/routes/ai.js:148",
+        "path": "backend/routes/ai.js:132",
         "route": "/refund-recommendation",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
       {
         "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:119",
+        "path": "frontend/src/App.jsx:99",
         "route": "/tools/refund-recommendation",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -6640,14 +6779,14 @@
       {
         "kind": "api",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "backend/routes/ai.js:239",
+        "path": "backend/routes/ai.js:223",
         "route": "/regulatory-flag",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
       {
         "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:123",
+        "path": "frontend/src/App.jsx:103",
         "route": "/tools/regulatory-flag",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -6687,7 +6826,7 @@
       {
         "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:126",
+        "path": "frontend/src/App.jsx:106",
         "route": "/tools/regulatory-sla",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -6743,7 +6882,7 @@
       {
         "kind": "api",
         "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/ai.js:545",
+        "path": "backend/routes/ai.js:549",
         "route": "/relevance-score",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -6828,8 +6967,34 @@
       {
         "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:96",
+        "path": "frontend/src/App.jsx:86",
         "route": "/cf/resolution-prediction",
+        "originApp": "legal-compliance-risk/public-records-search-agent"
+      }
+    ]
+  },
+  {
+    "name": "Resolutions",
+    "canonicalKey": "resolution",
+    "aliases": [],
+    "kinds": [
+      "api"
+    ],
+    "routes": [
+      "/complaints/:id/resolutions"
+    ],
+    "sourceProjects": [
+      "AIConsumerComplaintResolutionAgent"
+    ],
+    "consolidatedFromApps": [
+      "legal-compliance-risk/public-records-search-agent"
+    ],
+    "evidence": [
+      {
+        "kind": "api",
+        "sourceProject": "AIConsumerComplaintResolutionAgent",
+        "path": "backend/routes/complaintWorkflow.js:29",
+        "route": "/complaints/:id/resolutions",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
     ]
@@ -6857,14 +7022,14 @@
       {
         "kind": "api",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "backend/routes/ai.js:124",
+        "path": "backend/routes/ai.js:108",
         "route": "/response-draft",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
       {
         "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:118",
+        "path": "frontend/src/App.jsx:98",
         "route": "/tools/response-draft",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -6886,7 +7051,7 @@
   },
   {
     "name": "Results Pdf",
-    "canonicalKey": "pdf results",
+    "canonicalKey": "pdf result",
     "aliases": [],
     "kinds": [
       "api"
@@ -7067,7 +7232,7 @@
       {
         "kind": "api",
         "sourceProject": "AITrademarkBrandProtectionMonitor",
-        "path": "backend/routes/ai.js:94",
+        "path": "backend/routes/ai.js:92",
         "route": "/risk-scan",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -7093,7 +7258,7 @@
       {
         "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:97",
+        "path": "frontend/src/App.jsx:87",
         "route": "/cf/root-cause-analysis-automation",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -7122,7 +7287,7 @@
       {
         "kind": "api",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "backend/routes/ai.js:171",
+        "path": "backend/routes/ai.js:155",
         "route": "/root-cause-cluster",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -7136,7 +7301,7 @@
       {
         "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:120",
+        "path": "frontend/src/App.jsx:100",
         "route": "/tools/root-cause-cluster",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -7209,7 +7374,7 @@
       {
         "kind": "api",
         "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/ai.js:463",
+        "path": "backend/routes/ai.js:467",
         "route": "/search-optimizer",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -7300,14 +7465,14 @@
       {
         "kind": "api",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "backend/routes/ai.js:103",
+        "path": "backend/routes/ai.js:87",
         "route": "/sentiment-analysis",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
       {
         "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:117",
+        "path": "frontend/src/App.jsx:97",
         "route": "/tools/sentiment-analysis",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -7361,7 +7526,7 @@
       {
         "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:98",
+        "path": "frontend/src/App.jsx:88",
         "route": "/cf/sentiment-driven-escalation",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -7471,7 +7636,7 @@
       {
         "kind": "page",
         "sourceProject": "legalForms",
-        "path": "routes/auth.js:679",
+        "path": "routes/auth.js:691",
         "route": "/api/auth/social",
         "originApp": "legal-compliance-risk/firmflow-ai-merged"
       },
@@ -7660,7 +7825,7 @@
       {
         "kind": "api",
         "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "backend/routes/ai.js:181",
+        "path": "backend/routes/ai.js:178",
         "route": "/analyze/taxlien",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -7712,7 +7877,7 @@
       {
         "kind": "api",
         "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/ai.js:241",
+        "path": "backend/routes/ai.js:245",
         "route": "/timeline-builder",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -7768,7 +7933,7 @@
       {
         "kind": "api",
         "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "backend/routes/ai.js:376",
+        "path": "backend/routes/ai.js:373",
         "route": "/timeline-reconstruction",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -7869,8 +8034,50 @@
       },
       {
         "kind": "page",
+        "sourceProject": "AIDigitalcasemanager",
+        "path": "frontend/src/App.js:198",
+        "route": "/insights/timeline",
+        "originApp": "legal-compliance-risk/immigration-case-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIImmigrationCaseManager",
+        "path": "frontend/src/App.js:81",
+        "route": "/insights/timeline",
+        "originApp": "legal-compliance-risk/immigration-case-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPatentResearchFiling",
+        "path": "client/src/App.jsx:68",
+        "route": "/insights/timeline",
+        "originApp": "legal-compliance-risk/immigration-case-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIDigitalcasemanager",
+        "path": "frontend/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "legal-compliance-risk/immigration-case-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIImmigrationCaseManager",
+        "path": "frontend/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "legal-compliance-risk/immigration-case-manager"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIPatentResearchFiling",
+        "path": "client/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "legal-compliance-risk/immigration-case-manager"
+      },
+      {
+        "kind": "page",
         "sourceProject": "AIConsumerComplaintResolutionAgent",
-        "path": "frontend/src/App.jsx:87",
+        "path": "frontend/src/App.jsx:77",
         "route": "/insights/timeline",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
@@ -7925,48 +8132,6 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AIDigitalcasemanager",
-        "path": "frontend/src/App.js:198",
-        "route": "/insights/timeline",
-        "originApp": "legal-compliance-risk/immigration-case-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIImmigrationCaseManager",
-        "path": "frontend/src/App.js:81",
-        "route": "/insights/timeline",
-        "originApp": "legal-compliance-risk/immigration-case-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPatentResearchFiling",
-        "path": "client/src/App.jsx:68",
-        "route": "/insights/timeline",
-        "originApp": "legal-compliance-risk/immigration-case-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIDigitalcasemanager",
-        "path": "frontend/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "legal-compliance-risk/immigration-case-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIImmigrationCaseManager",
-        "path": "frontend/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "legal-compliance-risk/immigration-case-manager"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIPatentResearchFiling",
-        "path": "client/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "legal-compliance-risk/immigration-case-manager"
-      },
-      {
-        "kind": "page",
         "sourceProject": "AIBailBondRiskAssessor",
         "path": "client/src/App.js:102",
         "route": "/insights/timeline",
@@ -8016,31 +8181,31 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AIPermitZoningCompliance",
-        "path": "frontend/src/App.js:70",
+        "sourceProject": "AIExportControlSanctionsScreener",
+        "path": "client/src/App.js:138",
         "route": "/insights/timeline",
-        "originApp": "legal-compliance-risk/regulatory-compliance"
+        "originApp": "legal-compliance-risk/automatedatagovernance"
       },
       {
         "kind": "page",
-        "sourceProject": "ai_regulatory_compliance",
-        "path": "frontend/src/App.tsx:39",
+        "sourceProject": "AIGovernanceModelOps",
+        "path": "frontend/src/App.js:82",
         "route": "/insights/timeline",
-        "originApp": "legal-compliance-risk/regulatory-compliance"
+        "originApp": "legal-compliance-risk/automatedatagovernance"
       },
       {
         "kind": "page",
-        "sourceProject": "AIPermitZoningCompliance",
+        "sourceProject": "AIExportControlSanctionsScreener",
+        "path": "client/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "legal-compliance-risk/automatedatagovernance"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIGovernanceModelOps",
         "path": "frontend/src/pages/TimelineView.jsx",
         "route": "/TimelineView",
-        "originApp": "legal-compliance-risk/regulatory-compliance"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "ai_regulatory_compliance",
-        "path": "frontend/src/pages/TimelineView.tsx",
-        "route": "/TimelineView",
-        "originApp": "legal-compliance-risk/regulatory-compliance"
+        "originApp": "legal-compliance-risk/automatedatagovernance"
       },
       {
         "kind": "page",
@@ -8072,59 +8237,31 @@
       },
       {
         "kind": "page",
-        "sourceProject": "AIExportControlSanctionsScreener",
-        "path": "client/src/App.js:138",
+        "sourceProject": "AIPermitZoningCompliance",
+        "path": "frontend/src/App.js:70",
         "route": "/insights/timeline",
-        "originApp": "legal-compliance-risk/automatedatagovernance"
+        "originApp": "legal-compliance-risk/regulatory-compliance"
       },
       {
         "kind": "page",
-        "sourceProject": "AIGovernanceModelOps",
-        "path": "frontend/src/App.js:82",
+        "sourceProject": "ai_regulatory_compliance",
+        "path": "frontend/src/App.tsx:46",
         "route": "/insights/timeline",
-        "originApp": "legal-compliance-risk/automatedatagovernance"
+        "originApp": "legal-compliance-risk/regulatory-compliance"
       },
       {
         "kind": "page",
-        "sourceProject": "AIExportControlSanctionsScreener",
-        "path": "client/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "legal-compliance-risk/automatedatagovernance"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIGovernanceModelOps",
+        "sourceProject": "AIPermitZoningCompliance",
         "path": "frontend/src/pages/TimelineView.jsx",
         "route": "/TimelineView",
-        "originApp": "legal-compliance-risk/automatedatagovernance"
+        "originApp": "legal-compliance-risk/regulatory-compliance"
       },
       {
         "kind": "page",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "frontend/src/App.js:72",
-        "route": "/insights/timeline",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIProposalSOWGenerator",
-        "path": "frontend/src/App.js:4579",
-        "route": "/insights/timeline",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIDueDiligenceAssistant",
-        "path": "frontend/src/pages/TimelineView.jsx",
+        "sourceProject": "ai_regulatory_compliance",
+        "path": "frontend/src/pages/TimelineView.tsx",
         "route": "/TimelineView",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
-      },
-      {
-        "kind": "page",
-        "sourceProject": "AIProposalSOWGenerator",
-        "path": "frontend/src/pages/TimelineView.jsx",
-        "route": "/TimelineView",
-        "originApp": "legal-compliance-risk/due-diligence-assistant"
+        "originApp": "legal-compliance-risk/regulatory-compliance"
       },
       {
         "kind": "page",
@@ -8153,6 +8290,34 @@
         "path": "frontend/src/pages/TimelineView.jsx",
         "route": "/TimelineView",
         "originApp": "legal-compliance-risk/contract-negotiation-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "frontend/src/App.js:72",
+        "route": "/insights/timeline",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIProposalSOWGenerator",
+        "path": "frontend/src/App.js:4579",
+        "route": "/insights/timeline",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIDueDiligenceAssistant",
+        "path": "frontend/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
+      },
+      {
+        "kind": "page",
+        "sourceProject": "AIProposalSOWGenerator",
+        "path": "frontend/src/pages/TimelineView.jsx",
+        "route": "/TimelineView",
+        "originApp": "legal-compliance-risk/due-diligence-assistant"
       }
     ]
   },
@@ -8176,7 +8341,7 @@
       {
         "kind": "api",
         "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "backend/routes/ai.js:83",
+        "path": "backend/routes/ai.js:80",
         "route": "/analyze/title",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -8368,7 +8533,7 @@
       {
         "kind": "api",
         "sourceProject": "AITrademarkBrandProtectionMonitor",
-        "path": "backend/routes/ai.js:412",
+        "path": "backend/routes/ai.js:410",
         "route": "/uspto-search",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -8377,12 +8542,9 @@
   {
     "name": "Vital",
     "canonicalKey": "vital",
-    "aliases": [
-      "Vital Record"
-    ],
+    "aliases": [],
     "kinds": [
-      "api",
-      "model"
+      "api"
     ],
     "routes": [
       "/analyze/vital"
@@ -8397,29 +8559,20 @@
       {
         "kind": "api",
         "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "backend/routes/ai.js:167",
+        "path": "backend/routes/ai.js:164",
         "route": "/analyze/vital",
-        "originApp": "legal-compliance-risk/public-records-search-agent"
-      },
-      {
-        "kind": "model",
-        "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "backend/models/VitalRecord.js",
-        "route": "",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
     ]
   },
   {
-    "name": "Watchlists Page",
-    "canonicalKey": "watchlists",
+    "name": "Vital Record",
+    "canonicalKey": "record vital",
     "aliases": [],
     "kinds": [
-      "page"
+      "model"
     ],
-    "routes": [
-      "/WatchlistsPage"
-    ],
+    "routes": [],
     "sourceProjects": [
       "AIPublicRecordsSearchAgent"
     ],
@@ -8428,10 +8581,10 @@
     ],
     "evidence": [
       {
-        "kind": "page",
+        "kind": "model",
         "sourceProject": "AIPublicRecordsSearchAgent",
-        "path": "frontend/src/pages/WatchlistsPage.js",
-        "route": "/WatchlistsPage",
+        "path": "backend/models/VitalRecord.js",
+        "route": "",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
     ]
@@ -8456,7 +8609,7 @@
       {
         "kind": "api",
         "sourceProject": "AITrademarkBrandProtectionMonitor",
-        "path": "backend/routes/ai.js:443",
+        "path": "backend/routes/ai.js:441",
         "route": "/wipo-search",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       }
@@ -8486,7 +8639,7 @@
       {
         "kind": "api",
         "sourceProject": "AIeDiscoverySystem",
-        "path": "backend/routes/ai.js:760",
+        "path": "backend/routes/ai.js:764",
         "route": "/witness-profile",
         "originApp": "legal-compliance-risk/public-records-search-agent"
       },
